@@ -69,11 +69,11 @@
          * 1: show the clock in the center
          * 2: show the clock in the left position (LTR)
     -->
-    <integer name="def_clock_position">2</integer>
+    <integer name="def_clock_position">0</integer>
 
     <!-- Defaults for AOSP Global -->
 
     <!-- Default for Settings.Global.DISABLE_WINDOW_BLURS -->
-    <integer name="def_disable_window_blurs">0</integer>
+    <integer name="def_disable_window_blurs">1</integer>
 
 </resources>
